@@ -1,5 +1,5 @@
 import Link from "next/link";
-import todaydate from "./TodayDate";
+import TodayDateText from "./TodayDateText";
 import NavLinks from "./NavLinks";
 import { Suspense } from "react";
 import Marque from "./Marque";
@@ -18,7 +18,7 @@ const Navbar = () => {
                 <div>
                   <h1 className="font-bold text-2xl sm:text-3xl">বাজার দর</h1>
                   <p className="text-[10px] sm:text-[13px] text-stone-500">
-                    {todaydate}
+                    <TodayDateText />
                   </p>
                 </div>
               </div>

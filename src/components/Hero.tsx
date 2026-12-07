@@ -1,5 +1,5 @@
 import banner from "@/assets/bazar-hero.png";
-import todaydate from "./TodayDate";
+import TodayDateText from "./TodayDateText";
 import Image from "next/image";
 
 const Hero = () => {
@@ -8,7 +8,7 @@ const Hero = () => {
       <div className="space-y-3">
         <div>
           <span className="px-2 py-1 rounded-full text-[12px] sm:text-[14px] bg-[#e1f0e7] text-green-700">
-            {todaydate}
+            <TodayDateText />
           </span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-bold">

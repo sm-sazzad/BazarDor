@@ -63,7 +63,7 @@ const Marque = async () => {
         <Link className={`inline-block `} key={n.id} href={`/product/${n.id}`}>
           <div className="flex text-[16px] text-stone-600">
             <div>
-              {n.categoryIcon} {n.nameBn} {n.today.toLocaleString("bn-BD")}{" "}
+              {n.image} {n.nameBn} {n.today.toLocaleString("bn-BD")}{" "}
               টাকা/
               {unitBn[n.unit as keyof typeof unitBn]}{" "}
             </div>
